@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Admin Bot </title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.socket.io/4.6.1/socket.io.min.js"></script>
+</head>
+<body>
+  <div class="chat-container">
+    <!-- Header -->
+    <div class="chat-header">
+      <div class="chat-info">
+        <img src="https://cdn-icons-png.flaticon.com/512/4712/4712108.png" alt="bot" class="bot-icon" />
+        <div>
+          <h3>Chat with us</h3>
+          <p>We’re online</p>
+        </div>
+      </div>
+      <div class="header-icons" id="headerIcons">⋮</div>
+      <!-- Header dropdown menu -->
+      <div class="header-dropdown hidden" id="headerDropdown">
+        <p id="clearChat">Clear chat</p>
+      </div>
+    </div>
+
+    <!-- Chat Area -->
+    <div id="chat-box" class="chat-box"></div>
+
+    <!-- Input Section -->
+    <div class="input-area">
+      <div class="plus-icon" id="plusIcon">＋</div>
+
+      <div class="dropdown hidden" id="botDropdown">
+        <p onclick="selectBot('BotA')">🤖 Bot A</p>
+        <p onclick="selectBot('BotB')">🤖 Bot B</p>
+        <p onclick="selectBot('BotC')">🤖 Bot C</p>
+      </div>
+
+      <input id="msg" type="text" placeholder="Type a message..." />
+      <button id="send-btn" onclick="sendMessage()">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="22" height="22">
+          <path fill="#fff" d="M2 21l21-9L2 3v7l15 2-15 2z" />
+        </svg>
+      </button>
+    </div>
+
+    <p class="powered">powered by ignividhatech</p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
